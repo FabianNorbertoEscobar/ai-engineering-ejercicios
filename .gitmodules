@@ -1,0 +1,4 @@
+[submodule "ai-engineering-ejercicio-01-llm-async-client"]
+	path = ai-engineering-ejercicio-01-llm-async-client
+	url = git@github.com:FabianNorbertoEscobar/ai-engineering-ejercicio-01-llm-async-client.git
+	branch = main
